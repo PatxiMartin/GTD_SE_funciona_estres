@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estrés en el cuerpo: El vaso de agua que no para de llenarse</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Progress Bar -->
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+        
+        <!-- Slide Counter -->
+        <div class="slide-counter">
+            <span id="currentSlide">1</span> / <span id="totalSlides">10</span>
+        </div>
+
+        <!-- Slide 1: Cover -->
+        <div class="slide active" data-slide="1">
+            <div class="slide-content cover-slide">
+                <div class="glass-container intro-glass">
+                    <div class="glass">
+                        <div class="water-level" id="introWater"></div>
+                        <div class="glass-shine"></div>
+                        <div class="water-surface">
+                            <div class="wave"></div>
+                            <div class="wave wave-2"></div>
+                        </div>
+                    </div>
+                </div>
+                <h1 class="main-title">Estrés en el cuerpo</h1>
+                <p class="subtitle">El vaso de agua que no para de llenarse</p>
+                <button class="btn btn--primary btn--lg start-btn" onclick="nextSlide()">Comenzar</button>
+            </div>
+        </div>
+
+        <!-- Slide 2: Introduction -->
+        <div class="slide" data-slide="2">
+            <div class="slide-content intro-slide">
+                <div class="spinning-top">
+                    <div class="top-body"></div>
+                    <div class="top-tip"></div>
+                </div>
+                <h2>¿Alguna vez has sentido que llevas una peonza en la cabeza?</h2>
+                <div class="content-box">
+                    <p>El estrés es una reacción natural del cuerpo para hacer frente a retos y situaciones que percibimos como amenazantes.</p>
+                    <p>Cuando estamos estresados, nuestro cuerpo activa un sistema complejo que libera hormonas como la adrenalina y el cortisol.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Metaphor -->
+        <div class="slide" data-slide="3">
+            <div class="slide-content metaphor-slide">
+                <div class="glass-container">
+                    <div class="glass large-glass">
+                        <div class="glass-shine"></div>
+                    </div>
+                </div>
+                <h2>La metáfora del vaso</h2>
+                <div class="content-box">
+                    <p>Imagina que el estrés es como un <strong>vaso de agua</strong>.</p>
+                    <p>No un vaso cualquiera, no, este es el vaso donde se va acumulando todo lo que te preocupa, te agobia o te hace decir 'uff'.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Filling -->
+        <div class="slide" data-slide="4">
+            <div class="slide-content filling-slide">
+                <div class="glass-container">
+                    <div class="glass">
+                        <div class="water-level filling-water" id="fillingWater"></div>
+                        <div class="glass-shine"></div>
+                    </div>
+                    <div class="stressor-elements" id="stressorElements">
+                        <div class="stressor" data-delay="0.5s">📧 Correos urgentes</div>
+                        <div class="stressor" data-delay="1s">📅 Fechas límite</div>
+                        <div class="stressor" data-delay="1.5s">🤝 Reuniones inesperadas</div>
+                        <div class="stressor" data-delay="2s">⚠️ Problemas</div>
+                    </div>
+                </div>
+                <h2>El vaso que nunca se vacía solo</h2>
+                <div class="content-box">
+                    <p>Cada problema, fecha límite de entrega, correo urgente o reunión inesperada es como <strong>echarle un chorro de agua</strong> a ese vaso.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Overflow -->
+        <div class="slide" data-slide="5">
+            <div class="slide-content overflow-slide">
+                <div class="glass-container">
+                    <div class="glass">
+                        <div class="water-level overflow-water" id="overflowWater"></div>
+                        <div class="glass-shine"></div>
+                        <div class="overflow-liquid" id="overflowLiquid"></div>
+                    </div>
+                </div>
+                <h2 class="warning-title">El desbordamiento</h2>
+                <div class="content-box">
+                    <p>Llega un punto en el que dices <strong>'¡Eh, que el vaso ya está a punto de reventar!'</strong></p>
+                    <p>Y claro, ¡zas!, se te desborda todo.</p>
+                    <div class="symptoms-list">
+                        <div class="symptom">😰 Ansiedad</div>
+                        <div class="symptom">🤕 Dolores de cabeza</div>
+                        <div class="symptom">😵 Cervicales</div>
+                        <div class="symptom">😬 Tic nervioso</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: Valve -->
+        <div class="slide" data-slide="6">
+            <div class="slide-content valve-slide">
+                <div class="glass-container">
+                    <div class="glass">
+                        <div class="water-level valve-water"></div>
+                        <div class="glass-shine"></div>
+                        <div class="valve" id="valve">
+                            <div class="valve-handle"></div>
+                            <div class="steam" id="steam">
+                                <div class="steam-particle"></div>
+                                <div class="steam-particle"></div>
+                                <div class="steam-particle"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <h2>¿Y cómo se va el agua?</h2>
+                <div class="content-box">
+                    <p>El cuerpo tiene una especie de <strong>'mini evaporador de estrés'</strong>.</p>
+                    <p>Cuando haces pausas, descansas o respiras profundo, es como abrir una mini válvula para que esa agua se evapore poco a poco.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 7: Alert -->
+        <div class="slide" data-slide="7">
+            <div class="slide-content alert-slide">
+                <div class="alert-icon">⚠️</div>
+                <h2 class="alert-title">¡ALERTA!</h2>
+                <div class="alert-box">
+                    <p>Si te encuentras en un estado de nervios permanente y comienzas a <strong>olvidar los nombres</strong> de las personas más cercanas o de cosas que antes recordabas, es un síntoma de que el vaso está a punto de rebosar.</p>
+                    <div class="stop-message">
+                        <strong>ES HORA DE PARAR</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 8: Strategies -->
+        <div class="slide" data-slide="8">
+            <div class="slide-content strategies-slide">
+                <h2>¿Qué puedo hacer para que el vaso no se desborde?</h2>
+                <div class="strategies-grid">
+                    <div class="strategy-card" data-delay="0.3s">
+                        <div class="strategy-icon">😊</div>
+                        <h3>Para, respira y ríete</h3>
+                        <p>La risa es un buen desestresante</p>
+                    </div>
+                    <div class="strategy-card" data-delay="0.6s">
+                        <div class="strategy-icon">📋</div>
+                        <h3>Organiza tus tareas</h3>
+                        <p>Prioriza lo importante. Lo urgente suele ser síntoma de no haber planificado</p>
+                    </div>
+                    <div class="strategy-card" data-delay="0.9s">
+                        <div class="strategy-icon">🛑</div>
+                        <h3>Pon límites</h3>
+                        <p>Decir 'NO' también es cuidar tu vaso</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 9: Interactive -->
+        <div class="slide" data-slide="9">
+            <div class="slide-content interactive-slide">
+                <h2>¿Qué harías tú?</h2>
+                <div class="scenario-box">
+                    <p><strong>Situación:</strong> Tienes 4 reuniones al día + 20 correos urgentes. ¿Cómo cuidas tu vaso?</p>
+                </div>
+                <div class="options-container" id="optionsContainer">
+                    <button class="option-btn" data-result="overflow" onclick="selectOption(this, 'overflow', '¡Cuidado! El vaso se desborda')">
+                        Seguir llenando el vaso
+                    </button>
+                    <button class="option-btn" data-result="controlled" onclick="selectOption(this, 'controlled', '¡Excelente! Mantienes el vaso controlado')">
+                        Parar, respirar y priorizar
+                    </button>
+                    <button class="option-btn" data-result="overflow" onclick="selectOption(this, 'overflow', 'El vaso explota, necesitas poner límites')">
+                        Decir que sí a todo
+                    </button>
+                </div>
+                <div class="feedback-container hidden" id="feedbackContainer">
+                    <div class="feedback-glass">
+                        <div class="glass small-glass">
+                            <div class="water-level" id="feedbackWater"></div>
+                            <div class="glass-shine"></div>
+                            <div id="feedbackOverflow" class="overflow-liquid hidden"></div>
+                        </div>
+                    </div>
+                    <div class="feedback-message" id="feedbackMessage"></div>
+                    <button class="btn btn--secondary" onclick="resetInteractive()">Intentar de nuevo</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 10: Closing -->
+        <div class="slide" data-slide="10">
+            <div class="slide-content closing-slide">
+                <div class="glass-container">
+                    <div class="glass">
+                        <div class="water-level controlled-water"></div>
+                        <div class="glass-shine"></div>
+                        <div class="happy-face">😊</div>
+                    </div>
+                </div>
+                <h2>En resumen...</h2>
+                <div class="content-box">
+                    <p>El estrés es como ese vaso travieso que puede llenarse rápido, pero con cuidado y buen humor, podemos evitar que cause un terrible derrame.</p>
+                    <div class="cta-box">
+                        <p><strong>¿Quieres mantener el vaso a raya sin que rebose?</strong></p>
+                        <p class="cta-text">¡Vamos a ello!</p>
+                    </div>
+                    <button class="btn btn--primary btn--lg" onclick="goToSlide(1)">Volver al inicio</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="navigation">
+            <button class="nav-btn nav-btn--prev" id="prevBtn" onclick="prevSlide()">
+                ← Anterior
+            </button>
+            <button class="nav-btn nav-btn--next" id="nextBtn" onclick="nextSlide()">
+                Siguiente →
+            </button>
+        </div>
+
+        <!-- Instructions -->
+        <div class="instructions">
+            <p>Usa las flechas del teclado o los botones para navegar</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
